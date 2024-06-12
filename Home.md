@@ -1,7 +1,7 @@
 # Env Class
 
 ```zig
-pub fn init(allocator: *std.mem.Allocator, filePath: []const u8) !Env;
+pub fn init() !Env;
 pub fn get(env: *Env, key: []const u8) ![]const u8;
 pub fn deinit(env: *Env);
 ```
