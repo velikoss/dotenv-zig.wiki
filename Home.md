@@ -1,8 +1,10 @@
 # Env Class
 
-`pub fn init(allocator: *std.mem.Allocator, filePath: []const u8) !Env;`
-`pub fn get(env: *Env, key: []const u8) ![]const u8;`
-`pub fn deinit(env: *Env);`
+```zig
+pub fn init(allocator: *std.mem.Allocator, filePath: []const u8) !Env;
+pub fn get(env: *Env, key: []const u8) ![]const u8;
+pub fn deinit(env: *Env);
+```
 
 The Env class in dotenv-zig is used for parsing and managing environment variables from a `.env` file.
 
